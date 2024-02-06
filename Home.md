@@ -96,4 +96,4 @@ Featuring:
 | P17  | BLUE  |
 
 ## Schematic
-![](https://raw.githubusercontent.com/jaep99/ECE4180_FinalProject/Home/Schematic.png)
+![](https://github.com/jaep99/ECE4180_FinalProject/blob/089e6f7881c6d4ccfa1e20060b0a3173d2330bf4/Schematic.png)
