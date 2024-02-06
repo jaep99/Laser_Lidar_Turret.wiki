@@ -3,7 +3,8 @@ Georgia Institute of Technology ECE 4180 Final Project
 Team Members : Hyeonjae Park, John Bowzard
 
 ## Description
-The Laser Lidar Turret is a bluetooth controllable laser detection system. 
+The Laser Lidar Turret is a bluetooth controllable laser detection system.
+
 
 Featuring:
 * Horizontal & vertical detecting movement
@@ -24,6 +25,9 @@ Featuring:
 * [SD Card File System](https://os.mbed.com/cookbook/SD-Card-File-System)
 * [RGB LED](https://os.mbed.com/users/4180_1/notebook/rgb-leds/)
 * [Laser](https://www.amazon.com/Tactical-Flashlight-rechargeableUSB-Adjustable-Teaching/dp/B0B7D4K7HV/ref=sr_1_5?crid=2BMFAQFGVXDAY&keywords=laser&qid=1700187578&sprefix=laser%2Caps%2C110&sr=8-5&th=1)
+
+## Block Diagram
+![](https://github.com/jaep99/ECE4180_FinalProject/blob/933866a23e75bfc0fce2925000369933cdb858df/Block%20Diagram.png)
 
 ## Hardware Components Pinouts
 ### uLCD-144-G2 128 by 128 Smart Color LCD
@@ -111,3 +115,8 @@ Featuring:
 [https://www.youtube.com/watch?v=Zwwxa-yJVOc&ab_channel=HyeonjaePark](https://www.youtube.com/watch?v=Zwwxa-yJVOc&ab_channel=HyeonjaePark)
 
 ## Future Work
+* Connect the Pi with an mbed in order to link an external webcam for utilizing OpenCV to track the motion of foreign object
+* Implementing a mechanism to remotely control the ON/OFF switch of the laser pointer
+* Utilized 3D printed components to improve turret’s durability and stability
+* Invest in higher quality LIDAR to increase reading accuracy at longer distances
+* Improve reliability of overall system (audio trigger, LCD updating)
