@@ -97,3 +97,17 @@ Featuring:
 
 ## Schematic
 ![](https://github.com/jaep99/ECE4180_FinalProject/blob/089e6f7881c6d4ccfa1e20060b0a3173d2330bf4/Schematic.png)
+
+## Libraries
+* [Mbed LPC1768](http://mbed.org/users/mbed_official/code/mbed/builds/031413cf7a89)
+* [uLCD-144-G2 128 by 128 Smart Color LCD](https://os.mbed.com/users/4180_1/code/4DGL-uLCD-SE/)
+* [VL53L0X Time of Flight Distance Sensor](https://developer.mbed.org/teams/ST/code/X_NUCLEO_53L0A1/)
+* [RC Servos](https://os.mbed.com/users/simon/code/Servo/)
+* [Wave Player](https://os.mbed.com/users/sravet/code/wave_player/)
+* [SD Card File System](https://developer.mbed.org/users/4180_1/code/SDFileSystem_OldbutworkswithRTOS/)
+* [RTOS](http://developer.mbed.org/users/mbed_official/code/mbed-rtos/)
+
+## Video
+[https://www.youtube.com/watch?v=Zwwxa-yJVOc&ab_channel=HyeonjaePark](https://www.youtube.com/watch?v=Zwwxa-yJVOc&ab_channel=HyeonjaePark)
+
+## Future Work
