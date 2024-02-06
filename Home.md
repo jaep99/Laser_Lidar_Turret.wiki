@@ -4,7 +4,7 @@ Team Members : Hyeonjae Park, John Bowzard
 
 ## Description
 The Laser Lidar Turret is a bluetooth controllable laser detection system.
-![](https://github.com/jaep99/ECE4180_FinalProject/blob/5c4679b2d5ed1254cce55c88c0f63b3f62a4ff0a/Block%20Diagram.png)
+![](https://github.com/jaep99/ECE4180_FinalProject/blob/022344b8617959c0f7ce8497d1d4ffe523004245/Turret%20Img.png)
 
 Featuring:
 * Horizontal & vertical detecting movement
