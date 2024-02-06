@@ -95,5 +95,5 @@ Featuring:
 | P19  | GREEN |
 | P17  | BLUE  |
 
-## Schematic https://raw.githubusercontent.com/username/repository/branch/path/to/image.png
+## Schematic
 ![](https://raw.githubusercontent.com/jaep99/ECE4180_FinalProject/Home/Schematic.png)
