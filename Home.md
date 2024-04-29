@@ -1,6 +1,6 @@
-# Laser Lidar Turret
-Georgia Institute of Technology ECE 4180 Final Project
-Team Members : Hyeonjae Park, John Bowzard
+# Georgia Institute of Technology
+ECE 4180 Final Project
+<br>Team Members : Hyeonjae Park, John Bowzard
 
 ## Description
 The Laser Lidar Turret is a bluetooth controllable laser detection system.
@@ -115,10 +115,3 @@ Featuring:
 
 ## Video
 [https://www.youtube.com/watch?v=Zwwxa-yJVOc&ab_channel=HyeonjaePark](https://www.youtube.com/watch?v=Zwwxa-yJVOc&ab_channel=HyeonjaePark)
-
-## Future Work
-* Connect the Pi with an mbed in order to link an external webcam for utilizing OpenCV to track the motion of foreign object
-* Implementing a mechanism to remotely control the ON/OFF switch of the laser pointer
-* Utilized 3D printed components to improve turret’s durability and stability
-* Invest in higher quality LIDAR to increase reading accuracy at longer distances
-* Improve reliability of overall system (audio trigger, LCD updating)
